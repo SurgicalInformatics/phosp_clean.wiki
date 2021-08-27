@@ -11,10 +11,8 @@ Contents
   * [[Eligibility checklist|Eligibility checklist]]
   * [[CRF1A part 1|CRF1A part 1]]
 
-`public class Order`
-`{`
-    `public int OrderId { get; set; }`
-    `public int CustomerId { get; set; }`
+<details open>
+<summary>Already open...</summary>
 
-    `public List<int> Products { get; set; }`
-`}`
+<p>...</p>
+</details> 
