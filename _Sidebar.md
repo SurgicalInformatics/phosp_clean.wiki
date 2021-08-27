@@ -3,7 +3,7 @@ Contents
 <summary>[[Home|Home]]</summary>
 </details> 
 
-<details closed>
+<details open>
 <summary>Case report form definitions</summary>
 <ul>
 <li>[[Forms|Forms]]</li>
