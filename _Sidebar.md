@@ -10,3 +10,13 @@ Contents
   * [[Split tier consent|Split tier consent]]
   * [[Eligibility checklist|Eligibility checklist]]
   * [[CRF1A part 1|CRF1A part 1]]
+
+```c#
+public class Order
+{
+    public int OrderId { get; set; }
+    public int CustomerId { get; set; }
+
+    public List<int> Products { get; set; }
+}
+```
