@@ -1,0 +1,13 @@
+# Instructions for wiki push pull. 
+
+Then go to folder in command line. 
+cd phosp_clean.wiki.git
+git pull
+
+To push need a personal token. 
+Github -> Settings (top right menu under your face) -> Deveoper settings -> Personal token
+Generate and use this in command line when asked for password.  
+
+git add .
+git commit -m "new files"
+git push
