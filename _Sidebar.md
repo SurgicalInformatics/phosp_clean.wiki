@@ -65,6 +65,7 @@ Contents
 <li>[[Muscle Strength|Muscle Strength]]</li>
 <li>[[SPPB|SPPB]]</li>
 <li>[[Pre-PSQ|Pre-PSQ]]</li>
+<li>[[PSQ|PSQ]]</li>
 <li>[[Lab Log - Routine Blood|Lab Log - Routine Blood]]</li>
 <li>[[Lab Log - Urine|Lab Log - Urine]]</li>
 <li>[[Lab Log - Immuno|Lab Log - Immuno]]</li>
