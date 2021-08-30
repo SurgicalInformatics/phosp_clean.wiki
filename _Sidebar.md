@@ -15,5 +15,6 @@ Contents
 <li>[[Split tier consent|Split tier consent]]</li>
 <li>[[Eligibility checklist|Eligibility checklist]]</li>
 <li>[[CRF1A part 1|CRF1A part 1]]</li>
+<li>[[CRF1A part 2|CRF1A part 2]]</li>
 </ul>
 </details> 
