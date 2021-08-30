@@ -16,5 +16,6 @@ Contents
 <li>[[Eligibility checklist|Eligibility checklist]]</li>
 <li>[[CRF1A part 1|CRF1A part 1]]</li>
 <li>[[CRF1A part 2|CRF1A part 2]]</li>
+<li>[[CRF1A part 3|CRF1A part 3]]</li>
 </ul>
 </details> 
