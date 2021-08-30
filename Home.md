@@ -9,3 +9,5 @@ The full variable catalogue can be downloaded as an `.xlsx` file. The tables in 
 Users are encouraged to edit this Wiki. Just register with GitHub and you can do so. 
 
 Spreadsheet variable tables can be converted to Markdown [here](https://tabletomarkdown.com/convert-spreadsheet-to-markdown/).
+
+The [PHOSP-Covid Dashboard](https://argoshare.is.ed.ac.uk/phosp_dashboard/) provides recruitment information. 
