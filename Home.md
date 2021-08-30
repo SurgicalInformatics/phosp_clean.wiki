@@ -1,6 +1,6 @@
 # PHOSP-Covid data wiki
 
-This wiki contains information about the variables in the PHOSP-Covid dataset. Anyone can edit after logging into GitHub. 
+This wiki contains information about the variables in the PHOSP-Covid dataset. 
 
 The full variable catalogue can be downloaded as an `.xlsx` file. The tables in this are duplicated in the `Case report form definitions` menu in the sidebar on the right.  
 
