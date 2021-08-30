@@ -6,3 +6,6 @@ The full variable catalogue can be downloaded as an `.xlsx` file. The tables in 
 
 [Full variable catalogue (xlsx)](https://github.com/SurgicalInformatics/phosp_clean/wiki/phosp_data_variable_catalogue_v1.0.xlsx)
 
+Users are encouraged to edit this Wiki. Just register with GitHub and you can do so. 
+
+Spreadsheet variable tables can be converted to Markdown [here](https://tabletomarkdown.com/convert-spreadsheet-to-markdown/).
