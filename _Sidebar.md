@@ -4,6 +4,10 @@ Contents
 </details> 
 
 <details open>
+<summary>[[Additional Fields|Additional Fields]]</summary>
+</details> 
+
+<details open>
 <summary>Case Report Form Definitions</summary>
 <ul>
 <li>[[Forms|Forms]]</li>
