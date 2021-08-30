@@ -4,7 +4,7 @@ Contents
 </details> 
 
 <details open>
-<summary>Case report form definitions</summary>
+<summary>Case Report Form Definitions</summary>
 <ul>
 <li>[[Forms|Forms]]</li>
 <li>[[Timepoints|Timepoints]]</li>
