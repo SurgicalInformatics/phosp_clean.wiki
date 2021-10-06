@@ -1,9 +1,8 @@
 Contents
 <details open>
-<summary>[[PHOSP|PHOSP]]</summary>
+<summary>[[Home|Home]]</summary>
 </details> 
 
-<ul>
 <details open>
 <summary>[[Additional Fields|Additional Fields]]</summary>
 </details> 
@@ -77,5 +76,4 @@ Contents
 <li>[[Lab Log - Additional Tests|Lab Log - Additional Tests]]</li>
 <li>[[PCR Swab Tests|PCR Swab Tests]]</li>
 </ul>
-</details> 
-</ul>
+</details>
